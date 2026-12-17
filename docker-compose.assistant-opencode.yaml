@@ -9,4 +9,6 @@
 services:
   web:
     volumes:
+      - "${HOME}/.config/opencode:${HOME}/.config/opencode:cached"
+      - "${HOME}/.cache/opencode:${HOME}/.cache/opencode:cached"
       - "${HOME}/.local/share/opencode:${HOME}/.local/share/opencode:cached"

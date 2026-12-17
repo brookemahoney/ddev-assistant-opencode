@@ -31,10 +31,12 @@ After installation, make sure to commit the `.ddev` directory to version control
 
 ## Configuration
 
-The add-on mounts your host OpenCode shared configuration into the web container:
+The add-on mounts your host OpenCode configuration into the web container:
 
 | Host Path | Container Path | Purpose |
 | --------- | -------------- | ------- |
+| `~/.config/opencode` | `~/.config/opencode` | OpenCode configuration |
+| `~/.cache/opencode` | `~/.cache/opencode` | OpenCode cache |
 | `~/.local/share/opencode` | `~/.local/share/opencode` | OpenCode data (including auth) |
 
 On first `ddev restart`, the add-on:
