@@ -3,7 +3,6 @@ name: assistant-opencode
 project_files:
   - web-build/Dockerfile.assistant-opencode
   - config.assistant-opencode.yaml
-  - docker-compose.assistant-opencode.yaml
 
 post_install_actions:
   - echo "Please run 'ddev restart' to build the new configuration."
